@@ -1,7 +1,7 @@
 You have many different choices when it comes to installing liteshort. This page will serve as a guide to help you figure out which method is the best for you.
 
 Methods:
-1. [Debian and Ubuntu](#debian-and-ubuntu)
+1. [Debian and Ubuntu](#ubuntu-and-debian-deb)
 2. [From PyPi](#from-pypi)
 3. [From source](#from-source)
 
