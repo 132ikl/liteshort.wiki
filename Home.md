@@ -1,0 +1,1 @@
+Welcome to the liteshort wiki! For now, this is just developer nonsense. Installation procedures can be found in the README file.
