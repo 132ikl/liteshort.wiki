@@ -56,6 +56,8 @@ liteshort is now accessible through the socket file. If you want to use nginx, c
 ## Configuration
 The configuration file has an explanation for each option. This section will detail most important options which should be changed before using liteshort.
 
+The config file will automatically generate the first time you run liteshort, and it will be printed to the terminal. In most cases, the config is at /etc/liteshort/config.yml.
+
 `admin_hashed_password` or `admin_password`
 * These must be set in order to use the API. If you do not care about the API, simply set `disable_api` to true.
 As to not store the API password in cleartext, `admin_hashed_password` is preferred over `admin_password`. Once liteshort is installed, you can run `lshash` in order to generate the password hash. Set `admin_hashed_password` to the "hashed password" from the output.
