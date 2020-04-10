@@ -58,7 +58,7 @@ The configuration file has an explanation for each option. This section will det
 
 `admin_hashed_password` or `admin_password`
 * These must be set in order to use the API. If you do not care about the API, simply set `disable_api` to true.
-As to not store the API password in cleartext, `admin_hashed_password` is preferred over `admin_password`. Run `securepass.sh` in order to generate the password hash. Set `admin_hashed_password` to the output of the script, excluding the username header at the beginning of the hash.
+As to not store the API password in cleartext, `admin_hashed_password` is preferred over `admin_password`. Once liteshort is installed, you can run `lshash` in order to generate the password hash. Set `admin_hashed_password` to the "hashed password" from the output.
 Note that using admin_hashed_password is more resource-intensive than `admin_password`, so the API will be noticeably slower when using `admin_hashed_password`.
 
 `secret_key`
