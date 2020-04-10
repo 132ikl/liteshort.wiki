@@ -16,7 +16,7 @@ curl -o liteshort.deb <deb file link>
 sudo apt install ./liteshort.deb
 ```
 
-Congratulations, you have now installed liteshort! To access liteshort, you now need to setup your web server to host it. If you want to use nginx (recommended), head on over to the [[reverse web proxy|Nginx configuration]] page.
+Congratulations, you have now installed liteshort! To access liteshort, you now need to setup your web server to host it. If you want to use nginx (recommended), head on over to the [[reverse web proxy|Nginx configuration]] page. You can also check out the most important configuration options in the [configuration section](#configuration).
 
 ## From PyPi
 TODO
@@ -42,7 +42,7 @@ source venv/bin/activate
 pip3 install ./liteshort
 ```
 
-Edit `setup/liteshort.ini` and `setup/liteshort.service` as seen fit. Then copy `config.template.yml` to `config.yml`, and edit it as according to the [[configuration|Configuration]] page.
+Edit `setup/liteshort.ini` and `setup/liteshort.service` as seen fit. Then copy `config.template.yml` to `config.yml`, and edit as seen fit.
 
 Finally,
 ```sh
@@ -51,4 +51,15 @@ systemctl enable liteshort
 systemctl start liteshort
 ```
 
-liteshort is now accessible through the socket file. If you want to use nginx, continue on to the [[reverse proxy|Nginx configuration]] page.
+liteshort is now accessible through the socket file. If you want to use nginx, continue on to the [[reverse proxy|Nginx configuration]] page. You can also check out the most important configuration options in the [configuration section](#configuration).
+
+## Configuration
+The configuration file has an explanation for each option. This section will detail most important options which should be changed before using liteshort.
+
+`admin_hashed_password` or `admin_password`
+* These must be set in order to use the API. If you do not care about the API, simply set `disable_api` to true.
+As to not store the API password in cleartext, `admin_hashed_password` is preferred over `admin_password`. Run `securepass.sh` in order to generate the password hash. Set `admin_hashed_password` to the output of the script, excluding the username header at the beginning of the hash.
+Note that using admin_hashed_password is more resource-intensive than `admin_password`, so the API will be noticeably slower when using `admin_hashed_password`.
+
+`secret_key`
+* This is used for cookies in order to store messages between requests. It should be a randomized key 12-16 characters, comprised of letters, number, and symbols. A standard password from a generator works fine.
