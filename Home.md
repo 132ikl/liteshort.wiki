@@ -1,1 +1,1 @@
-Welcome to the liteshort wiki! For now, this is just developer nonsense. Installation procedures can be found in the README file.
+Welcome to the liteshort wiki! You can find installation procedures on the [[How to install||How to install]] page, and configuration options in the [[configuration||Configuration]] page.
