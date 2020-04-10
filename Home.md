@@ -1,1 +1,1 @@
-Welcome to the liteshort wiki! You can find installation procedures on the [[How to install||How to install]] page, and configuration options in the [[configuration||Configuration]] page.
+Welcome to the liteshort wiki! You can find installation procedures on the [How to Install](https://github.com/132ikl/liteshort/wiki/How-to-Install) page, and configuration options on the [configuration](https://github.com/132ikl/liteshort/wiki/Configuration) page.
