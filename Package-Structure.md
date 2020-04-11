@@ -6,6 +6,7 @@
 * Source directory: system Python module folder (eg. /usr/lib/python3/dist-packages/liteshort)
 * Config directory: /etc/liteshort/ OR appdirs.site_config_dir OR appdirs.user_config_dir
 * Socket file (if applicable): /run/liteshort.sock
+* Database file: /var/lib/liteshort/urls.db OR ~/.local/share/liteshort/urls.db
 
 **PyPi Package**:
 
