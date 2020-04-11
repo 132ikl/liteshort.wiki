@@ -1,4 +1,6 @@
-You have many different choices when it comes to installing liteshort. This page will serve as a guide to help you figure out which method is the best for you.
+You have many¹ different choices when it comes to installing liteshort. This page will serve as a guide to help you figure out which method is the best for you.
+
+¹: Docker image coming soon
 
 Methods:
 1. [Debian and Ubuntu](#ubuntu-and-debian-deb)
