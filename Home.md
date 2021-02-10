@@ -1,1 +1,1 @@
-Welcome to the liteshort wiki! You can find installation procedures on the [How to Install](https://github.com/132ikl/liteshort/wiki/How-to-Install) page.
+The wiki has moved along with the repo, please refer to the updated wiki [here](https://git.ikl.sh/132ikl/liteshort/wiki).
